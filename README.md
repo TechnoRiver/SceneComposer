@@ -1,38 +1,28 @@
-# Scene Composer
-### Cinematic Composition Generator for Blender
+# Scene Composer — Free procedural scene generator for Blender
 
-![Scene Composer](images/FeatureImage.png)
+Generate an abstract 3D scene in one click, then edit the objects, lighting and materials in Blender. Use the same layout to compare palettes, or generate a new arrangement for your next render.
 
----
+**Download the add-on** · [Blender 5.0 ZIP](https://github.com/TechnoRiver/SceneComposer/raw/refs/heads/main/scene_composer_blender50.zip) · [Blender 4.2 ZIP](https://github.com/TechnoRiver/SceneComposer/raw/refs/heads/main/scene_composer_blender42.zip) · [Installation](#installation) · [Watch the demo](#watch-it-in-action) · [Render gallery](#gallery)
 
-Skip the setup and dive straight into creation. **Scene Composer** is a free Blender Addon that generates professional, randomized environments with a single click. Use it as a high-quality foundation, then refine, swap, or remove elements directly in Blender to perfect your vision. It's the ultimate shortcut to professional compositions.
-
----
-
-## Features
-
-- **Cinematic Lighting** — Professional-grade illumination and shadow rendering.
-- **Configurable Object Distribution** — Precise control over object density and placement.
-- **Advanced Composition** — Layout modes guided by fundamental design principles (Contrast, Linearity, etc.).
-- **Comprehensive Material Presets** — Ready-to-use shaders for hard surfaces (metal, plastic), fabrics, and subsurface scattering (skin, jade).
-- **Instant Mood Setting** — Choose from a library of professionally balanced palettes to instantly shift the tone and emotion of your composition.
-
----
+![Abstract 3D composition generated with Scene Composer in Blender](images/FeatureImage.png)
 
 ## Installation
 
-**For Blender 5.0 (v1.0)**
+1. Download the ZIP for your Blender version above. Leave it zipped.
+2. In Blender, open **Edit → Preferences → Add-ons → Install from Disk** and select the ZIP. Enable the add-on if prompted.
+3. In the 3D Viewport, press **N** to open the sidebar and select **Primitives**.
+4. Click **Generate**. Move or remove objects to refine the composition, then click **Render**.
 
-1. Download: [scene_composer_blender50.zip](scene_composer_blender50.zip)
-2. **License:** GPL, Free
-3. In Blender 5.0 — Install via `Edit → Preferences → Add-ons → Install from Disk`
-4. Select the file `scene_composer_blender50.zip`
-5. After installing, press **N** in the 3D Viewport to open the sidebar and find the **Primitives** tab.
-6. **Usage:** Click the **Generate** button. Pick and prune generated assets. Click the **Render** button.
+For a first experiment, compare the [warm palette](#warm-palette) with [cool tones](#cool-tones). Try changing only the palette to see how it affects the same shapes.
 
-> Also available for Blender 4.2: [scene_composer_blender42.zip](scene_composer_blender42.zip)
+## Features
+
+- **Composition** — Choose a layout such as Contrast or Linearity and adjust object density and placement.
+- **Materials** — Try metal, plastic, fabric or translucent materials such as jade.
+- **Lighting and color** — Combine lighting and shadows with preset color palettes.
 
 ---
+
 ## Project Page
 [Scene Composer](https://micre13b.com/BlenderAddons/SceneComposer.html)
 
